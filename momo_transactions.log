@@ -1,0 +1,2 @@
+2026-06-04 10:15:20,123 - INFO - Deposit successful: +500000 VND. Current Balance: 500000
+2026-06-04 10:19:00,222 - WARNING - High value transaction detected: 10000000 VND to 0912345678
